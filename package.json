@@ -1,0 +1,12 @@
+{
+  "name": "telegram-channel-archiver",
+  "version": "0.1.0",
+  "description": "Archive Telegram channels and groups to Markdown/JSON/SQLite with full-text search.",
+  "type": "module",
+  "bin": { "tg-archive": "./dist/cli.js" },
+  "scripts": { "build": "tsc", "dev": "node --loader tsx src/cli.ts" },
+  "dependencies": {},
+  "devDependencies": { "typescript": "^5.6.0", "tsx": "^4.0.0", "@types/node": "^22.0.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/alien177122/telegram-channel-archiver" }
+}
