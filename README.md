@@ -1,20 +1,22 @@
 # telegram-channel-archiver
 
-Archive Telegram channels and groups to Markdown, JSON, or SQLite with full-text search.
+Archive Telegram channels and groups to Markdown, JSON, or text with full-text search.
 
 ## Features
 
-- Export messages, media, reactions
+- Live archiving via bot (add bot to group/channel)
+- Export to JSON / Markdown
+- Filter by chat
 - Incremental sync
-- Full-text search (SQLite FTS5)
-- Export to Markdown (one file per day/month)
-- Media download
+- Media type detection
 
 ## Quick start
 
 ```bash
 npm install
-npx tg-archive --channel @durov --out ./archive
+BOT_TOKEN=... npm run dev   # start archiving
+node dist/cli.js export --format markdown --out archive.md
+node dist/cli.js export --format json --out archive.json --chat -100123
 ```
 
 ## License
